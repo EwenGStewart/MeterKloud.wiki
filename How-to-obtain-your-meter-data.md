@@ -19,7 +19,7 @@ Many retailers or Networks provide data via an online portal, some require you t
 | State/Territory | DNSP            | Region               | Access (with link)                                                                 |
 |-----------------|-----------------|----------------------|------------------------------------------------------------------------------------|
 | ACT             | EvoEnergy       | ACT                  | [Online Form](https://evoenergy.com.au/Your-Energy/Meters/Request-meter-data). They may send it to you in PDF format, so reply and ask for NEM12 CSV format. |
-| NSW             | Essential Energy| Regional NSW         | [Online Form](https://www.essentialenergy.com.au/web-forms/retail-customer-single-nmi-request). To get NEM12 format, include "NEM12" in the to date: ![nem12-date.png](https://example.com/nem12-date.png) |
+| NSW             | Essential Energy| Regional NSW         | [Online Form](https://www.essentialenergy.com.au/web-forms/retail-customer-single-nmi-request). To get NEM12 format, include "NEM12" in the to date.  
 | NSW             | Ausgrid         | Northern Sydney      | [Online Form](https://www.ausgrid.com.au/Your-energy-use/Meters/Access-your-meter-data/Meter-data-request-form) |
 | NSW             | Endeavour Energy| South-west of Sydney | [Online Form](https://www.endeavourenergy.com.au/your-energy/your-electricity-meter/how-to-read-your-meter/customer-access-data) |
 | QLD             | Energex         | SEQ                  | [Online Form](https://www.energex.com.au/about-us/contact-us/forms/general-forms/meter-data-request) |
