@@ -21,7 +21,7 @@ Key Features:
 
 ### Getting Started
 
-See the section on [obtaining meter data](/How-to-obtain-your-meter-data). You need to obtain interval meter data and upload it to the site to get started. 
+See the section on [obtaining meter data](/EwenGStewart/MeterKloud/wiki/How-to-obtain-your-meter-data). You need to obtain interval meter data and upload it to the site to get started. 
 
 Once you have meter data you can upload it [here](https://orange-glacier-058c9a900.1.azurestaticapps.net/upload)
 
